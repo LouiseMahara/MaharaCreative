@@ -1,18 +1,4 @@
-/* Ajustes para ecrãs de telemóvel (até 768px) */
-@media (max-width: 768px) {
-  nav {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .menu {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 14px;
-  }
-}
-
-/*tira a borda branca que fica*/
+/* tira a borda branca que fica */
 * {
   margin: 0;
   padding: 0;
@@ -42,21 +28,36 @@ nav {
   list-style: none;
   gap: 20px;
   color: #3e3076;
-font-weight: bold;
+  font-weight: bold;
 }
 
 .menu a {
   text-decoration: none;
   color: inherit;
 }
+
 .nav-link {
-    text-decoration: none;
-    color: inherit;
-    padding-bottom: 4px;
+  text-decoration: none;
+  color: inherit;
+  padding-bottom: 4px;
 }
 
 .nav-link.ativo {
-    text-decoration: underline;
-    text-underline-offset: 6px; /* distância entre a palavra e a linha */
-    text-decoration-thickness: 2px; /* grossura do sublinhado */
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+/* Ajustes para telas de celular (até 768px) — sempre no final */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
 }
