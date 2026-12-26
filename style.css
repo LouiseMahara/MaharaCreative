@@ -1,0 +1,62 @@
+/* Ajustes para ecrãs de telemóvel (até 768px) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+}
+
+/*tira a borda branca que fica*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'rodiwide', sans-serif;
+}
+
+header {
+  background-color: #ceb6df;
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.imgLogo {
+  height: 50px;
+  width: auto;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  color: #3e3076;
+font-weight: bold;
+}
+
+.menu a {
+  text-decoration: none;
+  color: inherit;
+}
+.nav-link {
+    text-decoration: none;
+    color: inherit;
+    padding-bottom: 4px;
+}
+
+.nav-link.ativo {
+    text-decoration: underline;
+    text-underline-offset: 6px; /* distância entre a palavra e a linha */
+    text-decoration-thickness: 2px; /* grossura do sublinhado */
+}
